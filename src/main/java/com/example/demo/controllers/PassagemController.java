@@ -46,15 +46,8 @@ public class PassagemController {
 
     @PutMapping("/{id}")
     public ResponseEntity<Object> atualizarPassagem(@PathVariable Long id, @RequestBody PassagemRequestDTO dto){
-
+        return ResponseEntity.ok(this.passagemService.editar(id, dto));
     }
 
-
-
-
-    /*Crie o endpoint PUT /passagens/{id} utilizando a anotação de mapeamento de
-    requisição adequada (da família @RequestMapping ou @PutMapping).
-    No Service, busque a passagem pelo ID. Se existir, atualize os atributos com os dados
-    recebidos do DTO e retorne o objeto atualizado.*/
 
 }
